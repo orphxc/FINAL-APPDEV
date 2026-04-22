@@ -1,12 +1,12 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { TimerComponent } from './components/timer.component';
+import { SpotifyPlayerComponent } from './components/spotify-player.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  standalone: true,
+  imports: [RouterOutlet, TimerComponent, SpotifyPlayerComponent],
+  templateUrl: './app.component.html'
 })
-export class AppComponent {
-  title = 'study-tracker';
-}
+export class AppComponent {}
